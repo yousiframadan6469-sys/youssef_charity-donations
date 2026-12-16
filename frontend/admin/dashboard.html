@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Hope Charity</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header admin">
+    <div class="container nav">
+      <a href="/admin/dashboard.html" class="logo">⚙️ Admin Panel</a>
+      <nav>
+        <a href="/admin/dashboard.html" class="active">Dashboard</a>
+        <a href="/admin/campaigns.html">Campaigns</a>
+        <a href="/admin/donations.html">Donations</a>
+        <a href="/admin/donors.html">Donors</a>
+        <a href="/admin/messages.html">Messages</a>
+        <a href="/index.html">View site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Dashboard</h1>
+      <div id="dash-message" class="message"></div>
+      <div class="stats">
+        <div class="stat-card"><strong id="stat-campaigns">0</strong><span>Active campaigns</span></div>
+        <div class="stat-card"><strong id="stat-raised">0</strong><span>Total raised</span></div>
+        <div class="stat-card"><strong id="stat-donors">0</strong><span>Donors</span></div>
+        <div class="stat-card"><strong id="stat-month">0</strong><span>Donations this month</span></div>
+      </div>
+      <h2>Latest 5 donations</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Donor</th><th>Campaign</th><th>Amount</th><th>Date</th><th>Status</th></tr></thead>
+          <tbody id="latest-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Hope Charity - Admin Panel</p>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/admin-dashboard.js"></script>
+</body>
+</html>

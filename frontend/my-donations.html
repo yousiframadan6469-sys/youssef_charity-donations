@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My donations - Hope Charity</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/index.html" class="logo">💚 Hope Charity</a>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/campaigns.html">Campaigns</a>
+        <a href="/donate.html">Donate</a>
+        <a href="/my-donations.html" class="active">My donations</a>
+        <a href="/contact.html">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>My donations</h1>
+      <form id="search-form" class="form" novalidate>
+        <div class="field">
+          <label for="email">Enter the email you used when donating</label>
+          <input type="text" id="email" placeholder="you@example.com">
+          <small class="error" id="email-error"></small>
+        </div>
+        <button type="submit" class="btn">Show my donations</button>
+      </form>
+      <div id="my-message" class="message"></div>
+      <div id="table-box" class="table-wrap hidden">
+        <table>
+          <thead><tr><th>No.</th><th>Campaign</th><th>Amount</th><th>Date</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="donations-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Hope Charity - MMD 302 Project 18</p>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/my-donations.js"></script>
+</body>
+</html>

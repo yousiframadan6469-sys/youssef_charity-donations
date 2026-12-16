@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage donations - Hope Charity</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header admin">
+    <div class="container nav">
+      <a href="/admin/dashboard.html" class="logo">⚙️ Admin Panel</a>
+      <nav>
+        <a href="/admin/dashboard.html">Dashboard</a>
+        <a href="/admin/campaigns.html">Campaigns</a>
+        <a href="/admin/donations.html" class="active">Donations</a>
+        <a href="/admin/donors.html">Donors</a>
+        <a href="/admin/messages.html">Messages</a>
+        <a href="/index.html">View site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Manage donations</h1>
+      <div class="filters">
+        <select id="status-filter">
+          <option value="">All statuses</option>
+          <option value="received">received</option>
+          <option value="confirmed">confirmed</option>
+          <option value="cancelled">cancelled</option>
+        </select>
+      </div>
+      <div id="page-message" class="message"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Donor</th><th>Campaign</th><th>Amount</th><th>Date</th><th>Status</th><th>Delete</th></tr></thead>
+          <tbody id="donations-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Hope Charity - Admin Panel</p>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/admin-donations.js"></script>
+</body>
+</html>

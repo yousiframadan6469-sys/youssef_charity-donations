@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate - Hope Charity</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/index.html" class="logo">💚 Hope Charity</a>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/campaigns.html">Campaigns</a>
+        <a href="/donate.html" class="active">Donate</a>
+        <a href="/my-donations.html">My donations</a>
+        <a href="/contact.html">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Make a donation</h1>
+      <form id="donate-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" placeholder="Full name">
+          <small class="error" id="name-error"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="text" id="email" placeholder="you@example.com">
+          <small class="error" id="email-error"></small>
+        </div>
+        <div class="field">
+          <label for="campaign">Campaign</label>
+          <select id="campaign"><option value="">-- Choose a campaign --</option></select>
+          <small class="error" id="campaign-error"></small>
+        </div>
+        <div class="field">
+          <label for="amount">Amount (EGP)</label>
+          <input type="number" id="amount" placeholder="Minimum 10">
+          <div class="quick">
+            <button type="button" class="btn btn-outline btn-small" data-amount="50">50</button>
+            <button type="button" class="btn btn-outline btn-small" data-amount="100">100</button>
+            <button type="button" class="btn btn-outline btn-small" data-amount="200">200</button>
+            <button type="button" class="btn btn-outline btn-small" data-amount="500">500</button>
+          </div>
+          <small class="error" id="amount-error"></small>
+        </div>
+        <div class="field">
+          <label for="message">Message (optional)</label>
+          <textarea id="message" rows="3" placeholder="Write a short message..."></textarea>
+          <div class="counter" id="counter">0 / 200</div>
+          <small class="error" id="message-error"></small>
+        </div>
+        <button type="submit" class="btn">Donate now</button>
+        <div id="form-message" class="message"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Hope Charity - MMD 302 Project 18</p>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/donate.js"></script>
+</body>
+</html>

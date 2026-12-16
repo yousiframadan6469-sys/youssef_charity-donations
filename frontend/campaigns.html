@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campaigns - Hope Charity</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/index.html" class="logo">💚 Hope Charity</a>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/campaigns.html" class="active">Campaigns</a>
+        <a href="/donate.html">Donate</a>
+        <a href="/my-donations.html">My donations</a>
+        <a href="/contact.html">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>All campaigns</h1>
+      <div class="filters">
+        <input type="text" id="search" placeholder="Search by title...">
+        <select id="category"><option value="">All categories</option></select>
+        <select id="progress">
+          <option value="">Any progress</option>
+          <option value="low">Less than 50%</option>
+          <option value="mid">50% to 99%</option>
+          <option value="done">Goal reached</option>
+        </select>
+      </div>
+      <p id="count" class="progress-text"></p>
+      <div id="list-message" class="message"></div>
+      <div id="list" class="cards"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Hope Charity - MMD 302 Project 18</p>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/campaigns.js"></script>
+</body>
+</html>

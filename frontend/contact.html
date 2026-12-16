@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About & Contact - Hope Charity</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/index.html" class="logo">💚 Hope Charity</a>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/campaigns.html">Campaigns</a>
+        <a href="/donate.html">Donate</a>
+        <a href="/my-donations.html">My donations</a>
+        <a href="/contact.html" class="active">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>About us</h1>
+      <p>Hope Charity is a student project that connects donors with campaigns for water, education, health, food and relief.
+         Every donation is recorded, and every campaign shows how much money it has raised so far.</p>
+    </section>
+    <section class="container section">
+      <h2>Contact us</h2>
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name">
+          <small class="error" id="name-error"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="text" id="email">
+          <small class="error" id="email-error"></small>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4"></textarea>
+          <small class="error" id="message-error"></small>
+        </div>
+        <button type="submit" class="btn">Send message</button>
+        <div id="contact-message" class="message"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Hope Charity - MMD 302 Project 18</p>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/contact.js"></script>
+</body>
+</html>

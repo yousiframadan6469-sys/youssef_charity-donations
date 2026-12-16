@@ -1,0 +1,17 @@
+{
+  "name": "charity-donations",
+  "version": "1.0.0",
+  "description": "MMD 302 - Project 18: Charity Donations",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
